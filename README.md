@@ -51,22 +51,24 @@ Note: Emails may land in spam due to sender authentication limitations on the fr
 - Node.js
 - MongoDB Atlas account (cloud-hosted)
 - Google Gemini API key
+- Google Cloud project with the Gmail API enabled and OAuth 2.0 credentials (client ID, client secret and refresh token)
 
 
 ### Environment Variables
 
-Backend (set in Render dashboard):
+```
 MONGO_URI=your_mongodb_atlas_connection_string
 JWT_SECRET=your_jwt_secret
 GEMINI_API_KEY=your_gemini_api_key
 FRONTEND_URL=your_deployed_frontend_url
 ADMIN_TRIGGER_SECRET=your_admin_trigger_secret
+GMAIL_CLIENT_ID=your_google_oauth_client_id
+GMAIL_CLIENT_SECRET=your_google_oauth_client_secret
+GMAIL_REFRESH_TOKEN=your_gmail_refresh_token
+GMAIL_FROM=your_sender_gmail_address
+```
 
-Frontend (set in Vercel dashboard):
-REACT_APP_API_URL=your_deployed_backend_url
-
-
-Deployment
+## Deployment
 This project is deployed using:
 - Frontend: Vercel
 - Backend: Render (Docker)
