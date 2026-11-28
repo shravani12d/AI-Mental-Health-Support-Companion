@@ -27,7 +27,7 @@ Note: Emails may land in spam due to sender authentication limitations on the fr
 | Backend | Spring Boot, Java 17 |
 | Database | MongoDB |
 | AI | Google Gemini API |
-| Email | SendGrid |
+| Email | Gmail API (OAuth 2.0) |
 | Auth | JWT |
 
 ## Project Structure
@@ -51,7 +51,7 @@ Note: Emails may land in spam due to sender authentication limitations on the fr
 - Node.js
 - MongoDB Atlas account (cloud-hosted)
 - Google Gemini API key
-- SendGrid account with verified sender
+
 
 ### Environment Variables
 
@@ -59,7 +59,6 @@ Backend (set in Render dashboard):
 MONGO_URI=your_mongodb_atlas_connection_string
 JWT_SECRET=your_jwt_secret
 GEMINI_API_KEY=your_gemini_api_key
-SENDGRID_API_KEY=your_sendgrid_api_key
 FRONTEND_URL=your_deployed_frontend_url
 ADMIN_TRIGGER_SECRET=your_admin_trigger_secret
 
